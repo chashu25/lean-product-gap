@@ -1,0 +1,6 @@
+name = "product-gap"
+version = "1.0.0"
+defaultTargets = ["ProductGap"]
+
+[[lean_lib]]
+name = "ProductGap"
